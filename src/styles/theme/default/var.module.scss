@@ -1,0 +1,46 @@
+@import "./variable";
+
+:export {
+  color-white: $--color-white;
+  color-primary: $--color-primary;
+  color-success: $--color-success;
+  color-warning: $--color-warning;
+  color-danger: $--color-danger;
+  color-info: $--color-info;
+  color-black: $--color-black;
+  border-color-base: $--border-color-base;
+  color-text-placeholder: $--color-text-placeholder;
+  background-color-base: $--background-color-base;
+  disabled-color-base: $--disabled-color-base;
+  box-shadow-base: $--box-shadow-base;
+  color-primary-light-1: $--color-primary-light-1;
+  color-primary-light-2: $--color-primary-light-2;
+  color-primary-light-3: $--color-primary-light-3;
+  color-primary-light-4: $--color-primary-light-4;
+  color-primary-light-5: $--color-primary-light-5;
+  color-primary-light-6: $--color-primary-light-6;
+  color-primary-light-7: $--color-primary-light-7;
+  color-primary-light-8: $--color-primary-light-8;
+  color-primary-light-9: $--color-primary-light-9;
+  border-color-base: $--border-color-base;
+  color-text-placeholder: $--color-text-placeholder;
+  
+  background-color-base: $--background-color-base;
+  card-background-color: $--card-background-color;
+
+  disabled-color-base: $--disabled-color-base;
+  box-shadow-base: $--box-shadow-base;
+  font-path: $--font-path;
+  font-display: $--font-display;
+  font-size-extra-large: $--font-size-extra-large;
+  font-size-large: $--font-size-large;
+  font-size-medium: $--font-size-medium;
+  font-size-base: $--font-size-base;
+  font-size-small: $--font-size-small;
+  font-size-extra-small: $--font-size-extra-small;
+  font-weight-primary: $--font-weight-primary;
+  font-weight-secondary: $--font-weight-secondary;
+  font-line-height-primary: $--font-line-height-primary;
+  font-line-height-secondary: $--font-line-height-secondary;
+  font-color-disabled-base: $--font-color-disabled-base;
+}

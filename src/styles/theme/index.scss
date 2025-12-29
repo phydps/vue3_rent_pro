@@ -1,0 +1,20 @@
+@import "./dark/index";
+@import "./default/index";
+
+$themes: (
+  default: $default-theme,
+  dark: $dark-theme
+);
+
+@mixin themeify($themes: $themes) {
+  @each $theme-name, $theme-map in $themes {
+    $theme-map: $theme-map !global;
+    body[data-theme="#{$theme-name}"] & {
+      @content;
+    }
+  }
+}
+
+@function themed($key) {
+  @return map-get($theme-map, $key);
+}
